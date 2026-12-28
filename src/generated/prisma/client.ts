@@ -154,3 +154,8 @@ export type CouponRedemption = Prisma.CouponRedemptionModel
  * 
  */
 export type StoreSettings = Prisma.StoreSettingsModel
+/**
+ * Model ContactInquiry
+ * 
+ */
+export type ContactInquiry = Prisma.ContactInquiryModel
