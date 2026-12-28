@@ -2,8 +2,9 @@
 import { NestFactory } from '@nestjs/core';
 import { ValidationPipe, Logger } from '@nestjs/common';
 import helmet from 'helmet';
-
+import cookieParser from 'cookie-parser';
 import { AppModule } from './app.module.js';
+
 
 async function bootstrap() {
     const logger = new Logger('Bootstrap');
@@ -11,7 +12,8 @@ async function bootstrap() {
     const app = await NestFactory.create(AppModule, {
         rawBody: true,
     });
-
+    // Parse incoming authentication cookies.
+    app.use(cookieParser());
     // Secure HTTP response headers.
     app.use(helmet());
 

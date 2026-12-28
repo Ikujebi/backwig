@@ -13,7 +13,7 @@ import { AppService } from './app.service.js';
 
 import { MaintenanceModeGuard } from './common/guards/maintenance-mode.guard';
 import { PrismaModule } from './prisma/prisma.module';
-
+import { ContactModule } from './contact/contact.module';
 import { AuthModule } from './auth/auth.module';
 import { ProductsModule } from './products/products.module';
 import { CategoriesModule } from './categories/categories.module';
@@ -80,6 +80,7 @@ import { validateEnvironment } from './config/env.validation';
         DashboardModule,
         StoreSettingsModule,
         UsersModule,
+        ContactModule,
     ],
 
     controllers: [
